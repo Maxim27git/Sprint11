@@ -18,3 +18,4 @@ def test_comment_order(client,news,comments_10):
     comments=response.context['news'].comment_set.all()
     comments_created=[com.created for com in comments]
     assert comments_created==sorted(comments_created)
+    
